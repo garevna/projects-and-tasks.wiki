@@ -48,6 +48,12 @@ Now you are ready to run the demo version of the application. To do this, just c
 ## [![favicon-32x32](https://github.com/user-attachments/assets/de2ad0e6-d8db-466b-aef6-bc3ee7fc378e) Demo](https://garevna.github.io/projects-and-tasks/)
 
 
+[task-manager-02.webm](https://github.com/user-attachments/assets/4fecb545-8811-44f8-a782-58b0dcf1a77b)
+
+[task-manager-01.webm](https://github.com/user-attachments/assets/cd61473e-82bc-4748-91f5-ac87c2d18bc6)
 
 
-![favicon-32x32](https://github.com/user-attachments/assets/de2ad0e6-d8db-466b-aef6-bc3ee7fc378e)
+https://github.com/user-attachments/assets/25cf93fe-bc57-4c39-9ff2-f1ca3b60d1fe
+
+
+
